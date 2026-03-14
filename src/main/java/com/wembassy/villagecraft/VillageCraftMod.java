@@ -4,6 +4,7 @@ import com.wembassy.villagecraft.profession.ProfessionSystem;
 import com.wembassy.villagecraft.item.ModItems;
 import com.wembassy.villagecraft.block.ModBlocks;
 import com.wembassy.villagecraft.recipe.ModRecipes;
+import com.wembassy.villagecraft.trades.ProfessionTrades;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerEntityEvents;
 import net.minecraft.entity.passive.VillagerEntity;
@@ -22,6 +23,7 @@ public class VillageCraftMod implements ModInitializer {
         ModBlocks.register();
         ModRecipes.register();
         ProfessionSystem.register();
+        ProfessionTrades.register();
         
         ServerEntityEvents.ENTITY_LOAD.register((entity, world) -> {
             if (entity instanceof VillagerEntity) {
