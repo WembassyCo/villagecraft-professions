@@ -19,7 +19,17 @@ dependencies {
     minecraft "com.mojang:minecraft:1.20.1"
     mappings "net.fabricmc:yarn:1.20.1+build.10:v2"
     modImplementation "net.fabricmc:fabric-loader:0.15.7"
+    
+    // Fabric API modules
     modImplementation "net.fabricmc.fabric-api:fabric-api:0.91.0+1.20.1"
+    modImplementation "net.fabricmc.fabric-api:fabric-events-interaction-v0:0.6.0+1.20.1"
+    modImplementation "net.fabricmc.fabric-api:fabric-object-builder-api-v1:11.1.2+1.20.1"
+    modImplementation "net.fabricmc.fabric-api:fabric-item-group-api-v1:4.0.10+1.20.1"
+    
+    // FastUtil for maps
+    implementation("it.unimi.dsi:fastutil:8.5.12") {
+        transitive = false
+    }
 }
 
 processResources {

@@ -5,9 +5,12 @@ import com.wembassy.villagecraft.item.ModItems;
 import com.wembassy.villagecraft.profession.Profession;
 import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
 import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
-import net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper;
+import net.minecraft.entity.Entity;
+import net.minecraft.item.Item;
+import net.minecraft.item.ItemConvertible;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.Items;
+import net.minecraft.util.math.random.Random;
 import net.minecraft.village.TradeOffer;
 import net.minecraft.village.TradeOffers;
 
@@ -35,13 +38,6 @@ public class ProfessionTrades {
         registerFarmerTrades();
         registerHunterTrades();
         registerBardTrades();
-        
-        // Apply all trades
-        for (Map.Entry<Profession, Int2ObjectMap<TradeOffers.Factory[]>> entry : TRADE_FACTORIES.entrySet()) {
-            Profession profession = entry.getKey();
-            // Note: In a real implementation, we'd register these with the villager profession system
-            // For now, the trades are stored and can be applied
-        }
     }
     
     private static void registerWorkerTrades() {
@@ -83,7 +79,7 @@ public class ProfessionTrades {
     }
     
     private static void registerBlacksmithTrades() {
-        // Blacksmish crafts and sells tools
+        // Blacksmith crafts and sells tools
         addTrade(Profession.BLACKSMITH, 1,
             new SimpleTrade(Items.EMERALD, 4, Items.IRON_PICKAXE, 1, 4, 5),
             new SimpleTrade(Items.EMERALD, 3, Items.IRON_AXE, 1, 4, 5),
@@ -243,36 +239,29 @@ public class ProfessionTrades {
      * Simple trade implementation
      */
     private static class SimpleTrade implements TradeOffers.Factory {
-        private final net.minecraft.util.math.random.Random random = net.minecraft.util.math.random.Random.create();
-        private final Object buyItem;
+        private final Item buyItem;
         private final int buyCount;
-        private final Object sellItem;
+        private final Item sellItem;
         private final int sellCount;
         private final int maxUses;
         private final int experience;
-        private final int priceMultiplier;
+        private final float priceMultiplier;
         
-        SimpleTrade(Object buyItem, int buyCount, Object sellItem, int sellCount, 
+        SimpleTrade(ItemConvertible buyItem, int buyCount, ItemConvertible sellItem, int sellCount, 
                     int maxUses, int experience) {
-            this.buyItem = buyItem;
+            this.buyItem = buyItem.asItem();
             this.buyCount = buyCount;
-            this.sellItem = sellItem;
+            this.sellItem = sellItem.asItem();
             this.sellCount = sellCount;
             this.maxUses = maxUses;
             this.experience = experience;
-            this.priceMultiplier = 10; // 0.1 price variation
+            this.priceMultiplier = 0.05f;
         }
         
         @Override
-        public TradeOffer create(net.minecraft.entity.Entity entity, net.minecraft.util.math.random.Random random) {
-            ItemStack buy = buyItem instanceof net.minecraft.item.Item ? 
-                new ItemStack((net.minecraft.item.Item) buyItem, buyCount) :
-                new ItemStack(((net.minecraft.item.ItemConvertible) buyItem).asItem(), buyCount);
-                
-            ItemStack sell = sellItem instanceof net.minecraft.item.Item ? 
-                new ItemStack((net.minecraft.item.Item) sellItem, sellCount) :
-                new ItemStack(((net.minecraft.item.ItemConvertible) sellItem).asItem(), sellCount);
-                
+        public TradeOffer create(Entity entity, Random random) {
+            ItemStack buy = new ItemStack(buyItem, buyCount);
+            ItemStack sell = new ItemStack(sellItem, sellCount);
             return new TradeOffer(buy, sell, maxUses, experience, priceMultiplier);
         }
     }
