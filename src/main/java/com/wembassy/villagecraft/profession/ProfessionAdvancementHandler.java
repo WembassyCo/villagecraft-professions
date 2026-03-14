@@ -13,14 +13,13 @@ import net.minecraft.util.ActionResult;
 import net.minecraft.util.Hand;
 import net.minecraft.util.hit.EntityHitResult;
 import net.minecraft.world.World;
-import org.jetbrains.annotations.Nullable;
 
 public class ProfessionAdvancementHandler {
     
     public static void register() {
         VillageCraftMod.LOGGER.info("Registering profession advancement handler");
         
-        UseEntityCallback.EVENT.register((PlayerEntity player, World world, Hand hand, Entity entity, @Nullable EntityHitResult hitResult) -> {
+        UseEntityCallback.EVENT.register((PlayerEntity player, World world, Hand hand, Entity entity, EntityHitResult hitResult) -> {
             if (!(entity instanceof VillagerEntity)) {
                 return ActionResult.PASS;
             }
