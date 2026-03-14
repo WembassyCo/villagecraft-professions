@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB",
+    "GDG",
+    "PPP"
+  ],
+  "key": {
+    "B": { "item": "minecraft:bricks" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "D": { "item": "minecraft:diamond" },
+    "P": { "item": "villagecraft:parchment" }
+  },
+  "result": {
+    "item": "villagecraft:zoning_guide"
+  }
+}
