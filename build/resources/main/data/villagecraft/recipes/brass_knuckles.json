@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " B ",
+    "BBB",
+    "B B"
+  ],
+  "key": {
+    "B": { "item": "villagecraft:brass_ingot" }
+  },
+  "result": {
+    "item": "villagecraft:brass_knuckles"
+  }
+}

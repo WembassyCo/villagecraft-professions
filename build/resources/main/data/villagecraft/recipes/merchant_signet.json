@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " GE",
+    "GEG",
+    " EG"
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "E": { "item": "minecraft:emerald" }
+  },
+  "result": {
+    "item": "villagecraft:merchant_signet"
+  }
+}

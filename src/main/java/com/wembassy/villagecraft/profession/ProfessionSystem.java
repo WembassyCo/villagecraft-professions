@@ -2,6 +2,7 @@ package com.wembassy.villagecraft.profession;
 
 import com.wembassy.villagecraft.VillageCraftMod;
 import com.wembassy.villagecraft.item.ModItems;
+import com.wembassy.villagecraft.recipe.RecipeLocks;
 import net.minecraft.entity.passive.VillagerEntity;
 import net.minecraft.item.ItemStack;
 import net.minecraft.server.world.ServerWorld;

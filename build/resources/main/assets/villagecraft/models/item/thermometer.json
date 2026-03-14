@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/clock",
+  "textures": {
+    "layer0": "villagecraft:item/thermometer"
+  }
+}

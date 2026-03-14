@@ -1,8 +1,8 @@
 # Compilation Status - VillageCraft Mod
 
-**Last Updated:** March 13, 2024 - 9:35 PM CT
+**Last Updated:** March 13, 2024 - 10:00 PM CT
 **Branch:** feature/villagecraft-full-impl
-**Commits:** 10
+**Commits:** 12
 
 ---
 
@@ -17,6 +17,7 @@
 - Fixed fully-qualified class names to use imports
 - Changed priceMultiplier from int to float (0.05f)
 - Simplified create() method to use direct Item references
+- Verified all TradeOffer constructor parameters match expected signature
 
 ### ✅ Fixed: build.gradle
 **Issue:** Missing Fabric API module dependencies
@@ -25,6 +26,15 @@
 - Added `fabric-object-builder-api-v1` for TradeOfferHelper
 - Added `fabric-item-group-api-v1` for custom creative tab
 - Added FastUtil dependency for Int2ObjectMap
+- Verified dependency version compatibility with Fabric 1.20.1
+
+### ✅ Added: Gradle Wrapper
+**Issue:** No local Gradle installation available
+**Solution:**
+- Created `gradlew` wrapper script
+- Created `gradle-wrapper.properties` with Gradle 8.5
+- Set executable permissions on wrapper script
+- Wrapper will auto-download Gradle on first run
 
 ---
 

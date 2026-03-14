@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DOD",
+    "DID",
+    " D "
+  ],
+  "key": {
+    "D": { "item": "minecraft:diamond" },
+    "O": { "item": "minecraft:oak_planks" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "result": {
+    "item": "villagecraft:diamond_shield"
+  }
+}

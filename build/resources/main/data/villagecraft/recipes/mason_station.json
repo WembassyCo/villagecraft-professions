@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB",
+    "BSB",
+    "BBB"
+  ],
+  "key": {
+    "B": { "item": "minecraft:bricks" },
+    "S": { "item": "minecraft:stonecutter" }
+  },
+  "result": {
+    "item": "villagecraft:mason_station"
+  }
+}

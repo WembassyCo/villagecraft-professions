@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "GBG",
+    " S "
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "B": { "item": "minecraft:bricks" },
+    "S": { "item": "villagecraft:sealing_wax" }
+  },
+  "result": {
+    "item": "villagecraft:captain_badge"
+  }
+}

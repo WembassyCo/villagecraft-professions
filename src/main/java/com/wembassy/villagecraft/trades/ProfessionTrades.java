@@ -1,6 +1,7 @@
 package com.wembassy.villagecraft.trades;
 
 import com.wembassy.villagecraft.VillageCraftMod;
+import com.wembassy.villagecraft.block.ModBlocks;
 import com.wembassy.villagecraft.item.ModItems;
 import com.wembassy.villagecraft.profession.Profession;
 import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
@@ -142,8 +143,8 @@ public class ProfessionTrades {
         );
         
         addTrade(Profession.MASON, 3,
-            new SimpleTrade(Items.DIAMOND, 2, ModItems.REFINED_BRICKS, 32, 4, 12),
-            new SimpleTrade(Items.EMERALD_BLOCK, 1, ModItems.MASON_STATION, 1, 2, 20)
+            new SimpleTrade(Items.DIAMOND, 2, ModBlocks.REFINED_BRICKS, 32, 4, 12),
+            new SimpleTrade(Items.EMERALD_BLOCK, 1, ModBlocks.MASON_STATION, 1, 2, 20)
         );
     }
     

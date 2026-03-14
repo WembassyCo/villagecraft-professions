@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "minecraft:block/oak_planks",
+    "top": "villagecraft:block/carpenter_station_top",
+    "side": "villagecraft:block/carpenter_station_side"
+  }
+}

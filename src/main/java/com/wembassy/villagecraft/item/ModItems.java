@@ -185,52 +185,6 @@ public class ModItems {
     public static final Item HERBAL_BLEND = register("herbal_blend",
         new Item(new Item.Settings()));
     
-    // Items used in recipes but not yet defined
-    public static final Item TRADER_CHARTER = register("trader_charter",
-        new Item(new Item.Settings()));
-    public static final Item MANAGER_NOTEBOOK = register("manager_notebook",
-        new Item(new Item.Settings()));
-    public static final Item SUPPLY_MANIFEST = register("supply_manifest",
-        new Item(new Item.Settings()));
-    public static final Item ZONING_GUIDE = register("zoning_guide",
-        new Item(new Item.Settings()));
-    public static final Item BUILDERS_SQUARE = register("builders_square",
-        new Item(new Item.Settings()));
-    public static final Item DRUID_TUNIC = register("druid_tunic",
-        new Item(new Item.Settings()));
-    public static final Item MAGE_WAND = register("mage_wand",
-        new Item(new Item.Settings()));
-    public static final Item MARKSMAN_BOW = register("marksman_bow",
-        new Item(new Item.Settings()));
-    public static final Item RANGER_CROSSBOW = register("ranger_crossbow",
-        new Item(new Item.Settings()));
-    public static final Item CLERIC_STAFF = register("cleric_staff",
-        new Item(new Item.Settings()));
-    public static final Item POISONED_DAGGER = register("poisoned_dagger",
-        new Item(new Item.Settings()));
-    public static final Item MICROPHONE = register("microphone",
-        new Item(new Item.Settings()));
-    public static final Item GUITAR = register("guitar",
-        new Item(new Item.Settings()));
-    public static final Item STETHOSCOPE = register("stethoscope",
-        new Item(new Item.Settings()));
-    public static final Item BOWL_OF_MUSHROOM_SOUP = register("bowl_of_mushroom_soup",
-        new Item(new Item.Settings()));
-    public static final Item BEEKEEPER_SUIT = register("beekeeper_suit",
-        new Item(new Item.Settings()));
-    public static final Item MASON_BLUEPRINT = register("mason_blueprint",
-        new Item(new Item.Settings()));
-    public static final Item BREWMASTER_KEG = register("brewmaster_keg",
-        new Item(new Item.Settings()));
-    public static final Item IRON_SHEARS_MASTERWORK = register("iron_shears_masterwork",
-        new Item(new Item.Settings()));
-    public static final Item BUTCHER_KNIFE = register("butcher_knife",
-        new Item(new Item.Settings()));
-    public static final Item TANNERS_BUCKET = register("tanners_bucket",
-        new Item(new Item.Settings()));
-    public static final Item HUNTER_CROSSBOW = register("hunter_crossbow",
-        new Item(new Item.Settings()));
-    
     private static Item register(String name, Item item) {
         return Registry.register(Registries.ITEM, new Identifier(VillageCraftMod.MOD_ID, name), item);
     }

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LLL",
+    "OSO",
+    "LLL"
+  ],
+  "key": {
+    "L": { "item": "minecraft:leather" },
+    "O": { "item": "minecraft:oak_sapling" },
+    "S": { "item": "minecraft:spruce_sapling" }
+  },
+  "result": {
+    "item": "villagecraft:tree_sapling_bag"
+  }
+}

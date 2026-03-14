@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "PPP",
+    "DDD"
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_block" },
+    "P": { "item": "villagecraft:parchment" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "result": {
+    "item": "villagecraft:property_deed"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/bed",
+  "textures": {
+    "particle": "minecraft:block/oak_planks",
+    "bed": "villagecraft:block/inn_bed"
+  }
+}

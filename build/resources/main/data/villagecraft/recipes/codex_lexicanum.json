@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LDP",
+    "SES",
+    "SDP"
+  ],
+  "key": {
+    "L": { "item": "minecraft:lapis_lazuli" },
+    "D": { "item": "minecraft:diamond" },
+    "P": { "item": "villagecraft:parchment" },
+    "S": { "item": "minecraft:stone" },
+    "E": { "item": "minecraft:emerald" }
+  },
+  "result": {
+    "item": "villagecraft:codex_lexicanum"
+  }
+}
