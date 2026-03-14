@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:clay_ball" },
+    { "item": "minecraft:clay_ball" },
+    { "item": "minecraft:clay_ball" },
+    { "item": "minecraft:clay_ball" },
+    { "item": "minecraft:coal" }
+  ],
+  "result": {
+    "item": "villagecraft:clay_block_masterwork"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:honeycomb" },
+    { "item": "minecraft:red_dye" }
+  ],
+  "result": {
+    "item": "villagecraft:sealing_wax",
+    "count": 2
+  }
+}

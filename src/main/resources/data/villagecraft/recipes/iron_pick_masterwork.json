@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DDD",
+    " S ",
+    " O "
+  ],
+  "key": {
+    "D": { "item": "minecraft:diamond" },
+    "S": { "item": "minecraft:stick" },
+    "O": { "item": "minecraft:oak_planks" }
+  },
+  "result": {
+    "item": "villagecraft:iron_pick_masterwork"
+  }
+}

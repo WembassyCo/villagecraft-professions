@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GDG",
+    "L L"
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "D": { "item": "minecraft:diamond" },
+    "L": { "item": "minecraft:lapis_lazuli" }
+  },
+  "result": {
+    "item": "villagecraft:guild_crown"
+  }
+}

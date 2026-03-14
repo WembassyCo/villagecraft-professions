@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " GD",
+    "GEG",
+    "DG "
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_block" },
+    "E": { "item": "minecraft:emerald_block" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "result": {
+    "item": "villagecraft:diplomat_seal"
+  }
+}
